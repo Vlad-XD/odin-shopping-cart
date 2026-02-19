@@ -1,11 +1,17 @@
 import { Link } from 'react-router'
+import styles from './Header.module.css'
 
-function Header() {
+function Header({cartQty}) {
 
   return (
-    <div>
-      <Link to="/">This is a link for home</Link>
-      <Link to="/cart">This is a link for the shopping cart</Link>
+    <div className={styles.header}>
+      <Link to="/" className={styles.logo}>TechDeals</Link>
+      <Link to="/cart">
+        <div className={styles.cartContainer}>
+          <svg className={styles.cartIcon} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            {cartQty > 0 && <span className={styles.cartQty}>{cartQty <= 99 ? cartQty : "99+"}</span>}
+        </div>
+      </Link>
     </div>
   )
 }
