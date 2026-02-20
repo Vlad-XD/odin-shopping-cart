@@ -1,0 +1,44 @@
+.homeContainer {
+  height: 100%;
+  color: var(--main-text-color);
+  background: var(--main-bg-color);
+}
+
+.content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1rem;
+  margin-top: 5rem;
+}
+
+.title {
+  font-size: 5rem;
+  font-weight: bold;
+}
+
+.description {
+  font-size: 1.5rem;
+}
+
+.description,
+.shopBtn {
+  margin-left: 1rem;
+}
+
+.homeContainer .shopBtn {
+  color: var(--main-bg-color);
+}
+
+.shopBtn {
+  background-color: var(--main-accent-color);
+  font-size: 1.25rem;
+  padding: 0.25rem 1rem;
+  width: max-content;
+  margin-top: 2rem;
+  transition: filter 0.2s ease;
+}
+
+.shopBtn:hover {
+  filter: brightness(1.15);
+}
