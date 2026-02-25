@@ -1,0 +1,63 @@
+:root {
+  /* --card-width is defined in Shop.module.css */ 
+  --card-height: 17rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  height: var(--card-height);
+  width: var(--card-width);
+  color: var(--main-text-color);
+  background: var(--main-bg-color);
+  padding: 0.5rem 0.75rem;
+  outline: 1px rgba(0, 0, 0, 0.15) solid;
+}
+
+.imageContainer {
+  align-self: center;
+  width: calc(var(--card-width)*0.7);
+  height: calc(var(--card-width)*0.7);
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; 
+}
+
+.title {
+  font-size: 0.6rem;
+}
+
+.price {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.cartBtn, .inCartBtn {
+  background-color: #EFEFEF;
+  text-align: center;
+  margin-top: auto;
+  margin-bottom: 0.5rem;
+  font-size: 0.7rem;
+  padding: 0.1rem 0.5rem;
+  outline: 1px rgba(0, 0, 0, 0.4) solid;
+  transition: filter 0.2s ease;
+}
+
+.cartBtn:hover {
+  cursor: pointer;
+  filter: brightness(0.85);
+}
+
+.inCartBtn {
+  filter: brightness(0.85);
+}
+
+.inCartBtn:hover {
+  cursor: pointer;
+  filter: brightness(0.75);
+}
