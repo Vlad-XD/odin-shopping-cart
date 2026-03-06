@@ -1,0 +1,80 @@
+.contentContainer {
+  height: 100%;
+  display: flex;
+  padding: 1.5rem 1.5rem;
+  gap: 1.5rem;
+}
+
+.itemContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.itemContainerTitle {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.totalContainer {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  outline: 1px rgba(0, 0, 0, 0.15) solid;
+  height: max-content;
+  padding: 1rem 1.25rem;
+}
+
+.totalContainerTitle {
+  font-size: 1rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.subtotalContainer {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  width: 100%;
+  padding: 0.4rem 0;
+  margin: 0.4rem 0;
+  border-top: 1px rgba(0, 0, 0, 0.15) solid;
+  border-bottom: 1px rgba(0, 0, 0, 0.15) solid;
+}
+
+.totalLine {
+  display: flex;
+  font-size: 0.5rem;
+}
+
+.checkoutLine {
+  display: flex;
+  font-size: 0.8rem;
+}
+
+.priceLabel {
+  font-weight: bold;
+  margin-left: auto;
+}
+
+.checkoutButton {
+  background-color: var(--main-accent-color);
+  text-align: center;
+  margin-bottom: auto;
+  color: var(--main-bg-color);
+  font-size: 0.6rem;
+  font-weight: bold;
+  padding: 0.1rem 0.5rem;
+  transition: filter 0.2s ease;
+}
+
+.checkoutButton:hover {
+  cursor: pointer;
+  filter: brightness(0.85);
+}
+
+.checkoutButton:hover {
+  cursor: pointer;
+}
