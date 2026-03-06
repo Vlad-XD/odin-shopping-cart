@@ -1,6 +1,12 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { createBrowserRouter, RouterProvider } from 'react-router'
+
+import './styles/normalize.css';
+import './styles/reset.css';
+import './styles/global.css';
+import './main.css';
+
 import App from './App.jsx'
 import Error from './pages/Error/Error.jsx'
 import Home from './pages/Home/Home.jsx'
