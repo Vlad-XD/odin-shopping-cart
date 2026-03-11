@@ -1,4 +1,6 @@
 .homeContainer {
+  --title-font-size: 5rem;
+  --description-font-size: 1.5rem;
   height: 100%;
   color: var(--main-text-color);
   background: var(--main-bg-color);
@@ -13,12 +15,13 @@
 }
 
 .title {
-  font-size: 5rem;
+  font-size: var(--title-font-size);
   font-weight: bold;
+  white-space: nowrap;
 }
 
 .description {
-  font-size: 1.5rem;
+  font-size: var(--description-font-size);
 }
 
 .description,
@@ -41,4 +44,42 @@
 
 .shopBtn:hover {
   filter: brightness(1.15);
+}
+
+@media (max-width: 700px) {
+
+.title {
+  font-size: calc(var(--title-font-size)*4/5);
+}
+
+.description {
+  font-size: calc(var(--description-font-size)*4/5);
+}
+
+}
+
+@media (max-width: 500px) {
+
+.title {
+  font-size: calc(var(--title-font-size)*3/5);
+}
+
+.description {
+  font-size: calc(var(--description-font-size)*3/5);
+}
+
+.description,
+.shopBtn {
+  margin-left: 0.5rem;
+}
+
+}
+
+@media (max-width: 400px) {
+
+.title {
+  font-size: calc(var(--title-font-size)*2.25/5);
+}
+
+
 }

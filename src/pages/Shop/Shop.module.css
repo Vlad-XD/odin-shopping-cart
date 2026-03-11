@@ -14,5 +14,7 @@
   grid-template-columns: repeat(auto-fill, minmax(var(--card-width), 1fr));
   gap: 1rem;
   justify-items: center;
+  justify-content: center;
   margin-bottom: 3rem;
 }
+

@@ -38,6 +38,7 @@
 }
 
 .cartBtn, .inCartBtn {
+  color: var(--main-text-color);
   background-color: #EFEFEF;
   text-align: center;
   margin-top: auto;
@@ -60,4 +61,16 @@
 .inCartBtn:hover {
   cursor: pointer;
   filter: brightness(0.75);
+}
+
+@media (max-width: 600px) {
+
+.logo {
+  font-size: 1.5rem;
+}
+
+.card {
+  width: calc(var(--card-width)*0.8);
+}
+
 }

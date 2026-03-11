@@ -1,6 +1,7 @@
 .card {
   --image-width: 6rem;
   --card-height: 6rem;
+  --title-font-size: 0.6rem;
   display: flex;
   gap: 0.8rem;
   height: var(--card-height);
@@ -26,7 +27,7 @@
 }
 
 .title {
-  font-size: 0.6rem;
+  font-size: var(--title-font-size);
 }
 
 .qtyInput {
@@ -48,6 +49,7 @@
 }
 
 .removeBtn {
+  color: var(--main-text-color);
   background-color: #EFEFEF;
   text-align: center;
   margin-bottom: auto;
@@ -78,4 +80,51 @@
 
 .totalEachLabel {
   font-size: 0.4rem;
+}
+
+@media (max-width: 900px) {
+
+.title {
+  font-size: calc(var(--title-font-size)*0.7);
+}
+
+}
+
+@media (max-width: 600px) {
+
+.imageContainer {
+  width: calc(var(--image-width)*0.4);
+  height: calc(var(--image-width)*0.4);
+}
+
+.totalPriceLabel {
+  font-size: 0.6rem;
+}
+
+.totalContainer {
+  width: 2rem;
+}
+
+.qtyInput {
+  font-size: 0.4rem;
+}
+
+.removeBtn {
+  font-size: 0.4rem;
+}
+
+}
+
+@media (max-width: 450px) {
+
+.card {
+display: grid;
+grid-template-columns: min-content 1fr;
+row-gap: 0.2rem;
+}
+
+/* .qtyContainer {
+  flex-direction: row;
+} */
+
 }

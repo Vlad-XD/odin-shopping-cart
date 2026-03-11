@@ -78,3 +78,22 @@
 .checkoutButton:hover {
   cursor: pointer;
 }
+
+@media (max-width: 800px) {
+
+.contentContainer {
+  flex-direction: column-reverse;
+  justify-content: center;
+}
+
+.totalContainer {
+  justify-content: center;
+  margin-left: 0;
+}
+
+.checkoutButton {
+  align-self: center;
+  padding: 0.1rem 15%;
+}
+
+}
