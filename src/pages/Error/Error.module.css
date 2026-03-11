@@ -1,0 +1,26 @@
+.contentContainer {
+  display: flex;
+  flex-direction: column;
+  color: var(--main-text-color);
+  background: var(--main-bg-color);
+  padding: 1rem 1rem;
+
+}
+
+.errorMessage {
+  font-size: 2rem;
+}
+
+.errorBtn {
+  color: var(--main-text-color);
+  background-color: #c9c7c7;
+  font-size: 1.25rem;
+  padding: 0.25rem 1rem;
+  width: max-content;
+  margin-top: 2rem;
+  transition: filter 0.2s ease;
+}
+
+.errorBtn:hover {
+  filter: brightness(0.85);
+}
